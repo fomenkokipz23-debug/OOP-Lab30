@@ -1,0 +1,14 @@
+D:\OOP Lab30\lab30vN\bin\Debug\net10.0\lab30vN.exe
+D:\OOP Lab30\lab30vN\bin\Debug\net10.0\lab30vN.deps.json
+D:\OOP Lab30\lab30vN\bin\Debug\net10.0\lab30vN.runtimeconfig.json
+D:\OOP Lab30\lab30vN\bin\Debug\net10.0\lab30vN.dll
+D:\OOP Lab30\lab30vN\bin\Debug\net10.0\lab30vN.pdb
+D:\OOP Lab30\lab30vN\obj\Debug\net10.0\lab30vN.GeneratedMSBuildEditorConfig.editorconfig
+D:\OOP Lab30\lab30vN\obj\Debug\net10.0\lab30vN.AssemblyInfoInputs.cache
+D:\OOP Lab30\lab30vN\obj\Debug\net10.0\lab30vN.AssemblyInfo.cs
+D:\OOP Lab30\lab30vN\obj\Debug\net10.0\lab30vN.csproj.CoreCompileInputs.cache
+D:\OOP Lab30\lab30vN\obj\Debug\net10.0\lab30vN.dll
+D:\OOP Lab30\lab30vN\obj\Debug\net10.0\refint\lab30vN.dll
+D:\OOP Lab30\lab30vN\obj\Debug\net10.0\lab30vN.pdb
+D:\OOP Lab30\lab30vN\obj\Debug\net10.0\lab30vN.genruntimeconfig.cache
+D:\OOP Lab30\lab30vN\obj\Debug\net10.0\ref\lab30vN.dll
